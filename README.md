@@ -1,5 +1,5 @@
 # Description
-This is copy of Lofters hompage. Uploaded to be like an museum exhibit.
+This is copy of Lofters hompage. Uploaded to be like an museum exhibit.\
 Permanent link to demo is: [Lofters homepage](https://pokinbara-german.github.io/lofters-homepage-old/)
 
 ## Stack:
